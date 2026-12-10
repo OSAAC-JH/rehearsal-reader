@@ -70,7 +70,7 @@ th{background:var(--wash)}
 .seg{border-radius:.22em;transition:background-color .12s,box-shadow .12s}
 .seg.on{background:#ffe08a;box-shadow:0 0 0 .12em #ffe08a;color:var(--ink)}
 .seg.on-soft{background:#fff1c4;box-shadow:0 0 0 .12em #fff1c4}
-@media(hover:hover){#reader:not(.phrase-off) .seg{cursor:pointer}}
+#reader:not(.phrase-off) .seg{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .phrase-off .seg.on,.phrase-off .seg.on-soft{background:none;box-shadow:none}
 @media print{.seg.on,.seg.on-soft{background:none;box-shadow:none}}
 /*phrase-align:end*/
